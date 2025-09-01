@@ -1,0 +1,241 @@
+# ========================================
+# SchoolKit .gitignore - Comprehensive
+# ========================================
+
+# ========================================
+# PHP & Composer
+# ========================================
+vendor/
+composer.lock
+*.log
+
+# ========================================  
+# Development & Testing
+# ========================================
+tests/
+coverage/
+.phpunit.result.cache
+phpunit.xml.local
+phpstan.neon
+pest.xml
+*.tmp
+*.temp
+
+# ========================================
+# Build & Release Files  
+# ========================================
+build/
+dist/
+*.zip
+*.tar.gz
+*.7z
+create-release-zip.php
+schoolkit-*.zip
+docs-php/schoolkit-*.zip
+
+# ========================================
+# Development Analysis Files
+# ========================================
+*_audit.php
+*_analysis.php
+*_inventory.json
+*_issues.json
+validate_*.php
+audit_*.php
+function_inventory*.json
+doc_inventory*.json
+documentation_analysis*.json
+sync_issues*.json
+precise_*.php
+signature_validation*.json
+
+# ========================================
+# Database & Config
+# ========================================
+# Keep sample configs, ignore local ones
+config.local.php
+.env.local
+.env.production
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql.backup
+
+# ========================================
+# Storage & Cache
+# ========================================
+storage/logs/
+storage/cache/
+storage/sessions/
+storage/temp/
+storage/uploads/
+cache/
+tmp/
+temp/
+uploads/
+
+# ========================================  
+# Development Tools & Dependencies
+# ========================================
+# IDE Files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+*.code-workspace
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Git Tools
+.gitattributes.local
+
+# ========================================
+# Node.js & Frontend Build (if used)
+# ========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+/site/node_modules/
+/site/dist/
+/site/.astro/
+/site/package-lock.json
+
+# ========================================
+# Backup & Temporary Files
+# ========================================
+*.bak
+*.backup  
+*.swp
+*.swo
+*~
+.#*
+*.orig
+*.rej
+
+# ========================================
+# User Data & Uploads
+# ========================================
+files/
+data/
+*.csv
+*.xlsx
+*.xls
+user_uploads/
+
+# ========================================
+# Security & Keys
+# ========================================
+.env
+secrets.php
+*.key
+*.pem
+*.p12
+*.pfx
+ssh_keys/
+.ssh/
+skhoolargithub.pub
+skhoolargithub
+
+# ========================================
+# Documentation Build
+# ========================================
+/docs/build/
+/docs-php/*.zip
+docs-php/
+
+# ========================================
+# Claude Code & AI Tools
+# ========================================
+.claude/
+claude_*.md
+ai_*.txt
+
+# ========================================
+# Testing & Quality Tools
+# ========================================
+.php_cs.cache
+.php-cs-fixer.cache
+psalm.xml
+phan.xml
+infection.log
+.infection.log
+mutation-testing.log
+
+# ========================================
+# Runtime & Process Files
+# ========================================
+*.pid
+*.sock
+*.lock
+pids/
+logs/
+
+# ========================================
+# Documentation Exceptions
+# ========================================
+# Allow specific documentation files
+!/README.md
+!/LICENSE
+!/INSTALL.txt
+!/migrations/
+
+# ========================================
+# Keep Essential Directories
+# ========================================
+!storage/.gitignore
+!migrations/.gitkeep
+
+
+# ========================================
+# Claude Code & AI Tools
+# ========================================
+.claude/
+claude_*.md
+ai_*.txt
+
+# ========================================
+# Testing & Quality Tools
+# ========================================
+.php_cs.cache
+.php-cs-fixer.cache
+psalm.xml
+phan.xml
+infection.log
+.infection.log
+mutation-testing.log
+
+# ========================================
+# Runtime & Process Files
+# ========================================
+*.pid
+*.sock
+*.lock
+pids/
+logs/
+
+# ========================================
+# Documentation Exceptions
+# ========================================
+# Allow specific documentation files
+!/README.md
+!/LICENSE
+!/INSTALL.txt
+!/migrations/
+
+# ========================================
+# Keep Essential Directories
+# ========================================
+!storage/.gitignore
+!migrations/.gitkeep

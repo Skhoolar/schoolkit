@@ -1,0 +1,40 @@
+{
+    "name": "skhoolar/schoolkit",
+    "description": "SchoolKit is a simple, modular micro-framework for building school applications (MySQL only)",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Skhoolar",
+            "homepage": "https://skhoolar.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3",
+        "phpunit/phpunit": "^11",
+        "phpstan/phpstan": "^1.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Skhoolar\\SchoolKit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Skhoolar\\SchoolKit\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
